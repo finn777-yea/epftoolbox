@@ -15,7 +15,7 @@ from epftoolbox.evaluation import MAE, sMAPE, DM
 
 MARKETS = ["NP", "PJM", "BE", "FR", "DE"]
 FORECAST_DIR = "forecasts"
-DATASETS_DIR = "."
+DATASETS_DIR = "evaluation"
 
 
 def evaluate_market(market: str) -> dict:
